@@ -1,0 +1,27 @@
+
+> blueprint-generator@1.0.0 dev /Users/poreddylokeshreddy/Downloads/ml-floorplan_final
+> next dev
+
+   ▲ Next.js 15.5.6
+   - Local:        http://localhost:3000
+   - Network:      http://10.144.65.185:3000
+
+ ✓ Starting...
+ ✓ Ready in 1752ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1231ms (696 modules)
+ GET / 200 in 1562ms
+ GET / 200 in 123ms
+ ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ○ Compiling /analyze ...
+ ✓ Compiled /analyze in 537ms (762 modules)
+ GET /analyze 200 in 613ms
+ GET /analyze 200 in 15ms
+ GET / 200 in 41ms
+ GET /analyze 200 in 33ms
+ ✓ Compiled /generator in 363ms (767 modules)
+ GET /generator 200 in 444ms
+ GET / 200 in 51ms
+ GET / 200 in 184ms
+[?25h

@@ -1,0 +1,28 @@
+/Users/poreddylokeshreddy/Downloads/ml-floorplan_final/api_server.py:65: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Will watch for changes in these directories: ['/Users/poreddylokeshreddy/Downloads/ml-floorplan_final']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [7778] using WatchFiles
+Warning: google-genai library not installed. Run: pip install google-generativeai
+Warning: datasets library not installed. Run: pip install datasets
+INFO:     Started server process [7839]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Warning: google-genai library not installed. Run: pip install google-generativeai
+Warning: datasets library not installed. Run: pip install datasets
+Warning: No API key found. Please set OPENAI_API_KEY or GOOGLE_API_KEY
+Info: No API key provided — operating in mock/local mode without external image clients
+✅ Blueprint Generator initialized with bankole/floor-plans-dataset
+INFO:     127.0.0.1:58994 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61826 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61826 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7839]
+INFO:     Stopping reloader process [7778]
